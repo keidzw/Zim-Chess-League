@@ -1,0 +1,62 @@
+[
+  {
+    "id": "e1",
+    "matchId": "m5-1",
+    "time": "18:00",
+    "type": "match_start",
+    "title": "Match Commenced",
+    "description": "All 6 boards have launched their live games on Lichess! Harare Knights vs Bulawayo Kings is officially underway.",
+    "boardNumber": null,
+    "scoreState": "0.0 - 0.0"
+  },
+  {
+    "id": "e2",
+    "matchId": "m5-1",
+    "time": "18:32",
+    "type": "board_finish",
+    "title": "Board 4: Knights take the Lead!",
+    "description": "Spencer Masango (Harare Knights) defeats Ndasimba Nhlanhla on Board 4. A powerful Caro-Kann endgame grind gives the home side the first full point.",
+    "boardNumber": 4,
+    "scoreState": "1.0 - 0.0"
+  },
+  {
+    "id": "e3",
+    "matchId": "m5-1",
+    "time": "18:45",
+    "type": "board_finish",
+    "title": "Board 3: Split Point",
+    "description": "Kudzanayi Charinda and Castro Sibanda agree to a draw on Board 3 in a closed French Defense line. Both players defended flawlessly.",
+    "boardNumber": 3,
+    "scoreState": "1.5 - 0.5"
+  },
+  {
+    "id": "e4",
+    "matchId": "m5-1",
+    "time": "18:58",
+    "type": "board_finish",
+    "title": "Board 5: Kings Strike Back!",
+    "description": "Valentine Pasipanodya (Bulawayo Kings) levels the playing field by defeating Tinashe Chimbamu on Board 5 in an explosive King's Indian defense.",
+    "boardNumber": 5,
+    "scoreState": "1.5 - 1.5"
+  },
+  {
+    "id": "e5",
+    "matchId": "m5-1",
+    "time": "19:15",
+    "type": "board_finish",
+    "title": "Board 2: Makoto Dominates",
+    "description": "Rodwell Makoto defeats Sogan Mupandawana on Board 2. An exquisite Catalan endgame display puts the Harare Knights ahead once again.",
+    "boardNumber": 2,
+    "scoreState": "2.5 - 1.5"
+  },
+  {
+    "id": "e6",
+    "matchId": "m5-1",
+    "time": "19:30",
+    "type": "checkpoint",
+    "title": "Board 1 & 6 Heading to Time Trouble",
+    "description": "Two boards remain live! On Board 1, Farai Mandizha has a slight pawn advantage but low time against GM Robert Gwaze. On Board 6, Linda Shaba and Nomalungelo Ncube are locked in a tactical middle-game scramble.",
+    "boardNumber": 1,
+    "scoreState": "2.5 - 1.5"
+  }
+]

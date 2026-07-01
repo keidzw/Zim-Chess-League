@@ -1,0 +1,6 @@
+{
+  "name": "Zimbabwe Chess League",
+  "description": "A premium, modern platform that manages Zimbabwe's official online chess league with live match updates, global player leaderboards, fixture timelines, and detailed club profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
